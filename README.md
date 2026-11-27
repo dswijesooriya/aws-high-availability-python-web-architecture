@@ -1,4 +1,4 @@
-# Highly Available Python Web Application on AWS
+# Highly Available AWS Infrastructure for Python Web Application
 
 ## Overview
 
@@ -138,7 +138,7 @@ Application servers are not directly exposed to internet users.
 ### 2. Administrative Access Through Bastion Host
 
 The Bastion Host acts as a jump server for securely accessing application servers located in private subnets.
-Bastion Host(diagrams/bastin host-Accessing.jfif)
+![BastionHost](diagrams/bastinhost-Accessing.jfif)
 
 ```text
 Administrator's Computer
